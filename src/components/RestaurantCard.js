@@ -1,8 +1,6 @@
-import { CDN_URL } from "../utils/constants";
+const RestaurantCard = ({ resData }) => {
 
-const RestaurantCard = (props) => {
-
-  const { resData } = props;
+  const { title, category, rating, price, thumbnail } = resData;
 
   return (
     <div
@@ -14,24 +12,16 @@ const RestaurantCard = (props) => {
         width: "200px"
       }}
     >
-
       <img
-        className="res-logo"
-        alt="res-logo"
-        src={CDN_URL + "?random=" + encodeURIComponent(resData.name)}
+        src={thumbnail}
+        alt="product"
         style={{ width: "100%" }}
       />
 
-      <h3>{resData.name}</h3>
-
-      <h4>{resData.cuisine}</h4>
-
-      <h4>{resData.rating} stars</h4>
-
-      <h4>{resData.rating_count}</h4>
-
-      <h4>{resData.address}</h4>
-
+      <h3>{title}</h3>
+      <h4>Category: {category}</h4>
+      <h4>Rating: {rating} ⭐</h4>
+      <h4>Price: ₹{price}</h4>
     </div>
   );
 };

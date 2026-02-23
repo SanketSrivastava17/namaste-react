@@ -34,10 +34,33 @@
 }
 
 .filter-btn {
-    padding:10px;
-    margin: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin-left: 10px;
     cursor:pointer;
+    height:10px;
 }
 .res {
     width : 100%
+}
+
+.shimmer-container{
+    display: flex;
+}
+.shimmer-card{
+    height: 200px;
+    width: 400px;
+    background-color: #f0f0f0;
+    margin:20px;
+}
+.login{
+    padding: 0px 20px;
+    cursor: pointer;
+}
+
+.filter{
+    margin-top: 10px;
+    display: flex;
 }
